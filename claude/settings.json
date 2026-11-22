@@ -57,6 +57,7 @@
             "ExitPlanMode",
             "ExitWorktree",
             "mcp__ide__executeCode",
+            "mcp__ide__getDiagnostics",
             "NotebookEdit",
             "PushNotification",
             "RemoteTrigger",
