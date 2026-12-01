@@ -1,10 +1,10 @@
 {
     "attribution": false,
     "autoMemoryEnabled": false,
-    "disableArtifact": true,
     "disableBundledSkills": true,
     "disableClaudeAiConnectors": true,
     "disableWorkflows": true,
+    "enableArtifact": false,
     "enabledPlugins": {
         "better-tool-rows@akilin-plugins": true,
         "plugin-authoring@builtin": false,
