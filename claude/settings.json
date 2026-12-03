@@ -7,6 +7,7 @@
     "enableArtifact": false,
     "enabledPlugins": {
         "better-tool-rows@akilin-plugins": true,
+        "grill-me@akilin-plugins": true,
         "plugin-authoring@builtin": false,
         "prompt-bubbles@akilin-plugins": true
     },
