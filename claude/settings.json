@@ -1,5 +1,6 @@
 {
     "attribution": false,
+    "autoCompactWindow": 1e6,
     "autoMemoryEnabled": false,
     "disableBundledSkills": true,
     "disableClaudeAiConnectors": true,
