@@ -10,7 +10,8 @@
         "better-tool-rows@akilin-plugins": true,
         "grill-me@akilin-plugins": true,
         "plugin-authoring@builtin": false,
-        "prompt-bubbles@akilin-plugins": true
+        "prompt-bubbles@akilin-plugins": true,
+        "ui-tweaks@akilin-plugins": true
     },
     "extraKnownMarketplaces": {
         "akilin-plugins": {
