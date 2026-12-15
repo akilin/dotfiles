@@ -70,16 +70,15 @@ stow_claude_files() {
 merge_json() {
   local base="$1"
   local target="$2"
-  local current='{}'
 
   mkdir -p "$(dirname "${target}")"
-  if [ -s "${target}" ]; then
-    current="$(cat "${target}")"
-  fi
+  [ -s "${target}" ] || echo '{}' > "${target}"
 
+  # Pass the files, not their content: one argument cannot exceed 128 KB,
+  # and .claude.json grows past that.
   echo "Merging '${base}' -> ${target}"
   local merged
-  merged="$(jq -n --argjson cur "${current}" --slurpfile base "${base}" '$cur * $base[0]')"
+  merged="$(jq -s '.[0] * .[1]' "${target}" "${base}")"
   printf '%s\n' "${merged}" > "${target}"
 }
 
