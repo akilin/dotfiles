@@ -5,7 +5,8 @@
     {
       "context": "Chat",
       "bindings": {
-        "ctrl+l": "command:clear"
+        "ctrl+l": "command:clear",
+        "ctrl+д": "command:clear"
       }
     },
     {
