@@ -8,6 +8,8 @@
     "enableArtifact": false,
     "enabledPlugins": {
         "better-tool-rows@akilin-plugins": true,
+        "cc-plugin-easel@builtin": false,
+        "cc-plugin-telemetry@builtin": false,
         "cc-plugin-verbs@builtin": false,
         "claude-platform@builtin": false,
         "grill-me@akilin-plugins": true,
