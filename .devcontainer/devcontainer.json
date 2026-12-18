@@ -16,5 +16,6 @@
             }
         }
     },
+    "postStartCommand": "bash .devcontainer/enable-claude-docs.sh",
     "waitFor": "postStartCommand",
 }
