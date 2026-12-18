@@ -8,11 +8,11 @@
     "enableArtifact": false,
     "enabledPlugins": {
         "better-tool-rows@akilin-plugins": true,
+        "cc-plugin-verbs@builtin": false,
         "claude-platform@builtin": false,
         "grill-me@akilin-plugins": true,
         "plugin-authoring@builtin": false,
-        "prompt-bubbles@akilin-plugins": true,
-        "ui-tweaks@akilin-plugins": true
+        "prompt-bubbles@akilin-plugins": true
     },
     "extraKnownMarketplaces": {
         "akilin-plugins": {
